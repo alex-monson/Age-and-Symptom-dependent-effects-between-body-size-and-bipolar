@@ -5,8 +5,8 @@ This contains the code used to analyse results for the study titled:
 Authors: Alex Monson, Grace Power, Claire Haworth, Robyn Wootton
 
 ## Contents
--Code for LDSC Genetic Correlation Analyses.py
--Code for Mendelian Randomisation Analys.r
+- Code for LDSC Genetic Correlation Analyses.py
+- Code for Mendelian Randomisation Analys.r
 
 ## Background
 Mendelian Randomisation is a method used to estimate causal relationships between an exposure and outcome using genetic variants (single nucleotide polymorphisms (SNPs)) as instrument proxies for an exposure. Using genetic instruments attempts to mitigate from confounding by third variables but a causal effect between the exposure and outcome can only be inferred in various core conditions are met
