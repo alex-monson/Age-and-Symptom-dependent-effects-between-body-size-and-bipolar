@@ -209,7 +209,20 @@ out_dat <- read_outcome_data(
 )
 
 
-#Ever manic-like for >= 2 days
+#Mania - derived from GWAS by subtraction
+exp_dat <- read_exposure_data(
+  filename = "[NAME OF YOUR DATA FILE]",
+  sep = "\t",
+  snp_col = "SNP",
+  beta_col = "est",
+  se_col = "SE",
+  effect_allele_col = "A1",
+  other_allele_col = "A2",
+  pval_col = "Pval_Estimate"
+)
+
+
+#Subthreshold mania
 
 out_dat <- read_outcome_data(
   filename = "[NAME OF YOUR DATA FILE]",
