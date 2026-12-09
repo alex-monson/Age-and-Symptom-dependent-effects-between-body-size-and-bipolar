@@ -4,10 +4,10 @@ This contains the code used to analyse results for the study titled:
 
 Authors: Alex Monson, Grace Power, Claire Haworth, Robyn Wootton
 
-Preprint: <span style="color: blue;">Monson A, Power G, Haworth CM, Wootton RE. Symptom and Age Dependent Casual Effects of Body Size on Bipolar: A Mendelian Randomisation Study. medRxiv. 2026 Mar 27:2026-03.</span>
+Preprint: <span style="color: #0070C0;">Monson A, Power G, Haworth CM, Wootton RE. Symptom and Age Dependent Casual Effects of Body Size on Bipolar: A Mendelian Randomisation Study. medRxiv. 2026 Mar 27:2026-03.</span>
 
 ## Contents
--LDSC_from_Genomic_SEM_package.r
+- LDSC_from_Genomic_SEM_package.r
 - Code for Mendelian Randomisation Analys.r
 - Code for LDSC Genetic Correlation Analyses.py
   Note that the LDSC python script was used for the older LDSC analyses and is not reported in the manuscript
